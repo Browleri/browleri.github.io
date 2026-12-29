@@ -1,181 +1,47 @@
-# About Me
+# Martti Koivisto
 
-I’m a career-changing software developer with a strong analytical background from the finance industry. I’m currently training as a full-stack developer, focusing on building reliable, well-structured systems and developing practical problem-solving skills through peer-reviewed projects.
+I’m a software developer based in Helsinki. I work on industrial software at PlantSys, part of Documtec. Before moving into development I spent five years as an investment analyst. My interests include backend systems, data processing and software that interacts with physical devices.
 
-My previous career as an investment analyst sharpened my ability to work with complex data, reason rigorously, and build tools that support decision-making. I’m now applying those same skills to software development, with a growing focus on backend systems, data handling, and clean interfaces between components.
+## Selected projects
 
-I’m particularly interested in **fast-growing companies** where engineers have ownership and responsibility. While I enjoy working across the stack, I’m especially motivated to gain experience with **systems-level and embedded software** over time.
+- [MediStudy](../medistudy/) · I designed a study app for my wife’s second medical licensing exam in Finland, including adaptive review and self-hosting. I directed development with Claude Code, reviewed plans and iterated on feedback. She began using it in September 2026 and passed the exam on 12 November 2026 with a high grade. Public screenshots use simulated data.
+- [Airthings Monitor](https://github.com/Browleri/airthings-monitor) · A Go service that collects Bluetooth sensor readings, SQLite history and a React dashboard on a Raspberry Pi.
+- [Fund-O-Matic](../fund-o-matic/) · A CS50x project for modelling private market fund commitments and cash flows.
 
-I’m actively seeking **junior software developer / software engineer roles** where I can grow in a professional engineering environment and contribute to production-quality code.
+## Skills and tools used in projects
 
----
+- Go, TypeScript, JavaScript, Python, SQL, HTML, CSS and C fundamentals
+- React, Fastify, Node.js, Flask, REST APIs, SQLite, Drizzle ORM and Elasticsearch
+- Progressive web apps, IndexedDB, Telegram bots and Anthropic API integration
+- Git and GitHub, peer reviews, Vitest, Playwright, Linux, Docker and Raspberry Pi
 
-# Technical Skills
+## Professional experience
 
-**Languages**
+### Junior Software Developer · PlantSys / Documtec
+June 2026 – present
 
-* Go
-* JavaScript
-* Python
-* SQL
-* C (foundations)
+I maintain existing SaaS products and contribute to PlantSys and Möyhy.
 
-**Web & Backend**
+### Investment Analyst · Conficap Oy
+July 2020 – September 2025
 
-* REST APIs
-* Backend services in Go
-* Frontend fundamentals (HTML, CSS, JavaScript)
+I analysed investments across asset classes, built internal tools and supported financial reporting.
 
-**Databases**
+### Finance roles · London
+October 2019 – May 2020
 
-* Relational databases
-* SQL schema design and querying
-* Elasticsearch (hands-on project experience)
+I worked in financial analysis and reporting.
 
-**Tools & Practices**
+## Education
 
-* Git & GitHub
-* Peer code reviews
-* Command-line tooling
-* Basic system design and debugging
+- kood/Sisu, full-stack software development, October 2025 – present. Project-based work in Go, SQL and JavaScript. My team placed second in the Documtec hackathon. My peer review score was 4.9/5 across 27 reviewers.
+- Harvard University, CS50x, April – July 2025. Algorithms, memory, data structures and web development.
+- Lancaster University, Postgraduate Diploma in Finance, October 2018 – September 2019. My final project used Python to gather data and model equity valuations.
+- Católica Lisbon School of Business & Economics, BSc Management, September 2015 – August 2018. I also studied in the Netherlands and the UK and interned in India.
 
----
+## Other responsibilities
 
-# Education
-
-## kood/Sisu — Full-Stack Software Development
-
-**10/2025 – Present**
-
-* Intensive, peer-reviewed software development program
-* Hands-on coding projects using **Go, SQL, JavaScript**, and real-world datasets
-* Strong emphasis on collaboration, code reviews, and self-directed learning
-* Formal transition from finance into professional software development
-
-**Recognition & Performance**
-
-* **2nd place** — kood/Sisu × Documtec Hackathon
-
-  * Worked with **Elasticsearch** and real production-like data
-* **Highest points** in the kood/Sisu selection sprint
-* **Top 8%** ranked student cohort (2024)
-* **4.9 / 5 peer review score** (27 reviewers)
-
-  * **5 / 5** in teamwork and code reviews
-
----
-
-## Harvard University — CS50x: Introduction to Computer Science
-
-**04/2025 – 07/2025**
-
-* Strong theoretical foundation in computer science
-* Completed projects in **C, Python, SQL, JavaScript**, plus **HTML and CSS**
-* Focus on algorithms, memory management, data structures, and problem decomposition
-
----
-
-## Lancaster University — Postgraduate Diploma in Finance
-
-**10/2018 – 09/2019**
-
-* Top 5 Finance program in the UK
-* Final project written in **Python**, including:
-
-  * Web scraping
-  * Fetching data from external databases
-  * Quantitative share valuation models
-
----
-
-## Católica Lisbon School of Business & Economics — BSc Management
-
-**09/2015 – 08/2018**
-
-* Top 23 business school in the EU
-* International exposure:
-
-  * Internship in India
-  * Study exchanges in the Netherlands and the UK
-
----
-
-# Professional Experience
-
-## Investment Analyst — Conficap Oy
-
-**07/2020 – 09/2025**
-
-* Investment and portfolio analysis across multiple asset classes
-* Strategy formulation and performance evaluation
-* Built and maintained **internal tools and data workflows** to support analysis
-* Worked closely with IT-related development and financial reporting systems
-* Developed strong skills in:
-
-  * Analytical problem-solving
-  * Data-driven decision making
-  * Translating business requirements into technical solutions
-
----
-
-## Finance Roles — London
-
-**10/2019 – 05/2020**
-
-* Early-career roles in financial analysis and reporting
-* Experience in fast-paced, high-expectation professional environments
-
----
-
-# Positions of Responsibility
-
-## Co-Founder — Suomen Metsä
-
-**01/2022 – Present**
-
-* Co-founded a forest protection initiative in Finland
-* Organized fundraising events and operational activities
-* Raised approximately **€100k** to acquire and protect forest land
-* Experience in:
-
-  * Project coordination
-  * Stakeholder communication
-  * Long-term initiative building
-
----
-
-## Board Member — E3 Innovations Oy
-
-**11/2021 – 10/2024**
-
-* Board member in a vehicle data analytics startup
-* Exposure to:
-
-  * Data-driven product development
-  * Technology strategy
-  * Early-stage company decision-making
-
----
-
-## Board Member — Are Oy
-
-**03/2018 – Present**
-
-* Board member at Finland’s leading technical building services company (~€500M revenue)
-* Involved in discussions on:
-
-  * Strategy and performance evaluation
-  * International expansion
-  * M&A considerations
-
----
-
-# What I’m Looking For
-
-* Junior Software Developer / Software Engineer roles
-* Fast-growing companies with strong engineering ownership
-* Environments with code reviews, mentorship, and real responsibility
-* Opportunities to work on **backend, systems-level, and eventually embedded software**
-* Teams that value clarity, correctness, and continuous learning
-
----
+- Conficap Oy, board member since September 2022 and deputy board member from March 2021 until September 2022.
+- Suomen Metsä, co-founder since January 2022. We raised about €100,000 to buy and protect forest land.
+- E3 Innovations Oy, board member from November 2021 to October 2024.
+- ARE Oy, board member since March 2018.

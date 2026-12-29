@@ -1,4 +1,4 @@
-# 🚆 Pathfinding algorithm/simulator #
+# Stations Pathfinder
 
 ![Solution image](output.png)
 

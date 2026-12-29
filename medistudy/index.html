@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title data-i18n="studyTitle">MediStudy | Martti Koivisto</title>
+  <meta name="description" content="How I built a study app for my wife’s second medical licensing exam in Finland." data-i18n-content="studyDescription" />
+  <link rel="canonical" href="https://markka.net/medistudy/" />
+  <meta property="og:url" content="https://markka.net/medistudy/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="MediStudy | Martti Koivisto" />
+  <meta property="og:description" content="How I built a study app for my wife’s second medical licensing exam in Finland." />
+  <meta property="og:image" content="https://markka.net/assets/img/study-share.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicons/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="../assets/favicons/favicon-16x16.png" />
+  <link rel="icon" href="../assets/favicons/favicon.ico?v=1" />
+  <link rel="manifest" href="../assets/favicons/site.webmanifest" />
+  <script defer src="../assets/js/main.js"></script>
+</head>
+<body>
+  <div class="page">
+    <!-- Header: identity and global controls -->
+    <header class="site-header">
+      <a class="brand" href="../#projects"><span class="coin" aria-hidden="true">MK</span>markka.net</a>
+      <div class="controls" hidden>
+        <button type="button" class="language-toggle" data-i18n-aria="changeLanguage" aria-label="Switch to Finnish"><span lang="en">EN</span> / <span lang="fi">FI</span></button>
+        <button type="button" class="theme-toggle" data-i18n-aria="darkMode" aria-label="Dark mode" aria-pressed="false"><svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg><svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+      </div>
+    </header>
+    <!-- MediStudy: a personal project -->
+    <main class="case">
+      <a class="back" href="../#projects"><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg><span data-i18n="back">Back to projects</span></a>
+      <header class="case-intro">
+        <p class="eyebrow" data-i18n="caseDate">Personal project · September–November 2026</p>
+        <h1>MediStudy</h1>
+        <p data-i18n="caseLead">I started building a study app for my wife about seven weeks before her second medical licensing exam in Finland. She began using it almost immediately.</p>
+        <p data-i18n="caseResult">She took the exam on 12 November 2026 and passed with a high grade.</p>
+      </header>
+      <figure>
+        <div class="study-preview">
+          <img src="topics.png" width="1020" height="678" data-i18n-alt="heat" alt="MediStudy’s topic mastery view with simulated data" />
+          <img src="home.png" width="410" height="790" data-i18n-alt="mobile" alt="Mobile study plan with simulated data" />
+        </div>
+        <figcaption data-i18n="demoNote">MediStudy, called Kuulustelu in the app. All screenshots use simulated study data and example answers.</figcaption>
+      </figure>
+      <div class="story">
+        <h2 data-i18n="why">From notes to daily practice</h2>
+        <p data-i18n="material">The exam, Suomalainen terveydenhuolto, covers the Finnish healthcare system, forensic medicine and prescribing. We had material for all three. The harder question was how to spend the next fifteen minutes.</p>
+        <p data-i18n="materials">I started with three study pages and structured notes. Each topic, paragraph and question got a stable identifier so I could correct the material without losing her progress. She could practise with flashcards, write essays or take a timed mock exam.</p>
+        <section class="with-phone">
+          <div>
+            <h2 data-i18n="revision">When a wrong answer matters most</h2>
+            <p data-i18n="confidence">After choosing an answer, she’d also say whether she guessed, felt unsure or was confident. The app schedules another review even for a lucky guess. Wrong answers marked “certain” get first priority when they come up for review.</p>
+            <p data-i18n="fsrs">I wanted the schedule to adapt to a fixed deadline. The app uses the FSRS spaced repetition library and shortens the maximum review interval as the exam approaches. If there are too many reviews for the day, it prioritises material she’s likely to forget by exam day.</p>
+          </div>
+          <img loading="lazy" src="drill.png" width="410" height="790" data-i18n-alt="drillPic" alt="A mobile practice question asking how confident the learner is" />
+        </section>
+        <h2 data-i18n="guardrails">A second opinion on essays</h2>
+        <p data-i18n="grade">She graded her own essay against an outline first. She could then ask for AI feedback and compare the two assessments point by point. Her own assessment determined the next review. During a mock exam the tutor was switched off.</p>
+        <figure class="essay">
+          <img loading="lazy" src="essay.png" width="599" height="426" data-i18n-alt="essayPic" alt="Example of a disagreement between the tutor and the learner on the third grading criterion" />
+          <figcaption data-i18n="essayNote">Example feedback on a fictional study plan. The learner and the tutor disagree on how to track progress.</figcaption>
+        </figure>
+        <p data-i18n="errors">Some tutor answers went wrong when the model went beyond the study notes. The app now flags those passages and lets the learner request a review. When I corrected an answer, the app also flagged the correction in any note where she had saved it.</p>
+        <h2 data-i18n="loop">What changed with use</h2>
+        <p data-i18n="feedback">An early change limited new questions to topics she had marked as read. In October we added a follow-up to each clarification so she could reopen it if my answer didn’t help. A few days before the exam, she asked for a single printable sheet of Latin abbreviations and Roman numerals.</p>
+        <p data-i18n="lesson">At the start I was thinking about how to schedule revision. In the final week we used a browser test to make sure that list would fit on one sheet of A4.</p>
+        <h2 data-i18n="engineering">How it runs</h2>
+        <div class="architecture" role="img" data-i18n-aria="architecture" aria-label="The React app and Telegram bot connect to a Fastify server that handles scheduling, SQLite storage and optional AI calls.">
+          <div><span>React · PWA</span><span>Telegram</span></div>
+          <strong>Node.js · Fastify · TypeScript</strong>
+          <div><span>SQLite · Drizzle</span><span>FSRS</span><span>Anthropic API</span></div>
+        </div>
+        <p data-i18n="offline">I ran the app on my home server with Docker and automated the backups. If her phone lost its connection mid-session, IndexedDB held the answers until it reconnected. Each answer carried its original timestamp and a unique ID so a retry couldn’t count it twice. Telegram quizzes fed into the same schedule.</p>
+        <h2 data-i18n="roleHeading">My role and Claude Code</h2>
+        <p data-i18n="ownership">I planned the adaptive review system, home server setup and Telegram quizzes. I also wanted the app to work without AI, with human review for any questions generated by the model. I asked Claude Code to propose solutions, reviewed the plans and directed the implementation. Claude Code implemented features and wrote tests under my direction. My wife’s feedback shaped what we changed next.</p>
+        <p data-i18n="tests">Vitest covers scheduling and scoring. Playwright tests exercise full workflows, including answering a question offline and syncing it when the connection returns.</p>
+        <a class="back" href="../#projects"><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg><span data-i18n="back">Back to projects</span></a>
+      </div>
+    </main>
+    <footer class="footer">
+      <span>© Martti Koivisto</span>
+      <a href="../docs/" data-i18n="siteNotes">How I built this site</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -3,505 +3,392 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title data-i18n="pageTitle">Martti Koivisto | markka.net</title>
-  <meta name="description" content="Portfolio of Martti Koivisto, a junior full-stack developer with a strong analytical background, focusing on backend systems and data-driven software." data-i18n-content="metaDescription" />
+  <title data-i18n="pageTitle">Martti Koivisto | Software developer in Helsinki</title>
+  <meta name="description" content="I’m a Helsinki-based software developer working on PlantSys. Explore my projects in adaptive learning, indoor air monitoring and investment analysis." data-i18n-content="metaDescription" />
+  <link rel="canonical" href="https://markka.net/" />
+  <meta property="og:url" content="https://markka.net/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Martti Koivisto | Software developer in Helsinki" />
+  <meta property="og:description" content="I’m a Helsinki-based software developer working on PlantSys. Explore my projects in adaptive learning, indoor air monitoring and investment analysis." />
+  <meta property="og:image" content="https://markka.net/assets/img/portfolio-share.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/styles.css" />
   <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png" />
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png" />
   <link rel="icon" href="assets/favicons/favicon.ico?v=1" />
   <link rel="manifest" href="assets/favicons/site.webmanifest" />
+  <script defer src="assets/js/main.js"></script>
 </head>
 <body>
   <div class="page">
-    <!-- Header: identity, status, and global toggles -->
-    <header class="site-header reveal" style="--delay: 60ms;">
-      <div class="brand">
-        <div class="coin-mark" aria-hidden="true">
-          <div class="coin"><span>mk</span></div>
-        </div>
-        <div class="brand-text">
-          <p class="eyebrow" data-i18n="eyebrow">markka.net</p>
-          <h1>Martti Koivisto</h1>
-          <p class="subtitle" data-i18n="subtitle">
-            Junior full-stack developer with finance-grade rigor. I focus on backend services, data handling, and clean interfaces.
-          </p>
-        </div>
-      </div>
-      <div class="header-actions">
-        <a class="status-pill" href="#contact" data-tab-link="contact" data-i18n="statusOpen">Open to junior developer roles</a>
-        <div class="toggle-row">
-          <button class="theme-toggle" type="button" aria-pressed="false">
-            <span class="theme-label">Theme: Light</span>
-          </button>
-          <button class="language-toggle" type="button" aria-pressed="false">
-            <span class="language-label">Language: EN</span>
-          </button>
-        </div>
+    <!-- Header: identity and global controls -->
+    <header class="site-header">
+      <a class="brand" href="./"><span class="coin" aria-hidden="true">MK</span>markka.net</a>
+      <div class="controls" hidden>
+        <button type="button" class="language-toggle" data-i18n-aria="changeLanguage" aria-label="Switch to Finnish"><span lang="en">EN</span> / <span lang="fi">FI</span></button>
+        <button type="button" class="theme-toggle" data-i18n-aria="darkMode" aria-label="Dark mode" aria-pressed="false"><svg class="icon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg><svg class="icon sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
       </div>
     </header>
-
-    <!-- Hero: primary pitch, focus, and stack snapshot -->
+    <!-- Hero: current work and a personal project -->
     <section class="hero">
-      <div class="hero-left reveal" style="--delay: 140ms;">
-        <h2 data-i18n="heroHeading">From finance rigor to software craft</h2>
-        <p class="lead" data-i18n="heroLead">
-          I build dependable backend services, clear APIs, and data workflows. I value clarity, ownership, and steady delivery, and I enjoy working in teams that care about how things are built.
-        </p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#contact" data-tab-link="contact" data-i18n="ctaContact">Contact me</a>
-          <a class="btn ghost" href="#projects" data-tab-link="projects" data-i18n="ctaProjects">View projects</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-card">
-            <strong>Top 8%</strong>
-            <span data-i18n="statLabel1">ranked in my starting batch</span>
-          </div>
-          <div class="stat-card">
-            <strong>2nd</strong>
-            <span data-i18n="statLabel2">kood/Sisu × Documtec hackathon</span>
-          </div>
-          <div class="stat-card">
-            <strong>4.9/5</strong>
-            <span data-i18n="statLabel3">peer review score (27 reviewers)</span>
-          </div>
-        </div>
+      <div class="portrait">
+        <img src="assets/img/martti.webp" width="640" height="640" data-i18n-alt="portrait" alt="Martti Koivisto" />
       </div>
-
-      <div class="hero-right reveal" style="--delay: 220ms;">
-        <div class="card focus-card">
-          <h3 data-i18n="focusHeading">Current focus</h3>
-          <ul class="list">
-            <li data-i18n="focusItem1">kood/Sisu full-stack program (Go, SQL, JavaScript)</li>
-            <li data-i18n="focusItem2">Building reliable backend services and REST APIs</li>
-            <li data-i18n="focusItem3">Exploring systems-level and embedded paths</li>
-          </ul>
-        </div>
-        <div class="card coin-card">
-          <div class="coin coin-lg" aria-hidden="true"><span>mk</span></div>
-          <div>
-            <h3 data-i18n="coinHeading">The markka coin</h3>
-            <p data-i18n="coinBody">A nod to my initials (MK) and Finland's former currency.</p>
-          </div>
-        </div>
-        <div class="card stack-card">
-          <h3 data-i18n="stackFocusHeading">Stack snapshot</h3>
-          <ul class="tag-list stack-tags">
-            <li><button class="tag-link" type="button" data-tech="go">Go</button></li>
-            <li><button class="tag-link" type="button" data-tech="javascript">JavaScript</button></li>
-            <li><button class="tag-link" type="button" data-tech="react">React</button></li>
-            <li><button class="tag-link" type="button" data-tech="typescript">TypeScript</button></li>
-            <li><button class="tag-link" type="button" data-tech="sql">SQL</button></li>
-            <li><button class="tag-link" type="button" data-tech="rest-api">REST APIs</button></li>
-          </ul>
+      <div class="intro">
+        <p class="eyebrow"><span data-i18n="role">Software developer</span> <span class="location"><svg class="icon location" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0M14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></svg>Helsinki</span></p>
+        <h1>Martti Koivisto</h1>
+      </div>
+      <div class="bio">
+        <p data-i18n="work">I develop software for monitoring industrial processes at PlantSys, part of Documtec. Before that, I spent five years as an investment analyst.</p>
+        <p data-i18n="home">My latest project started at home. I built a study app for my wife as she prepared for her second medical licensing exam in Finland.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#contact" data-tab-link="contact"><svg class="icon mail" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2zM2 6l10 7L22 6"/></svg><span data-i18n="ctaContact">Get in touch</span></a>
+          <a href="https://github.com/Browleri"><svg class="icon github" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 22v-3c-3.5 1-4-1.5-5-2m11 5v-4c0-1-.3-1.7-1-2 3.2-.4 6-1.7 6-6 0-1.4-.5-2.5-1.3-3.4.3-1 .4-2.1-.1-3.5-1.4 0-2.7.7-3.7 1.3a11 11 0 0 0-5.8 0C8 3.7 6.7 3 5.4 3c-.5 1.4-.4 2.6-.1 3.6C4.5 7.5 4 8.6 4 10c0 4.3 2.8 5.6 6 6-.6.3-1 1-1 2v1"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/marttikoivisto/"><svg class="icon linkedin" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM7 10v7m0-10v.1M11 17v-7m0 3c0-4 6-4 6 0v4"/></svg>LinkedIn</a>
         </div>
       </div>
     </section>
 
-    <!-- Tabs: main navigation for panels below -->
-    <nav class="tabs" role="tablist" aria-label="Portfolio sections" data-i18n-aria="navLabel">
-      <button class="tab" type="button" role="tab" aria-selected="true" aria-controls="about" id="tab-about" data-tab="about" data-i18n="tabAbout">
-        About me
-      </button>
-      <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="projects" id="tab-projects" data-tab="projects" data-i18n="tabProjects">
-        Projects
-      </button>
-      <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="experience" id="tab-experience" data-tab="experience" data-i18n="tabExperience">
-        Experience
-      </button>
-      <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="stack" id="tab-stack" data-tab="stack" data-i18n="tabStack">
-        Stack & skills
-      </button>
-      <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="contact" id="tab-contact" data-tab="contact" data-i18n="tabContact">
-        Contact me
-      </button>
+    <!-- Tabs: links also navigate the complete page without JavaScript -->
+    <nav class="tabs" data-i18n-aria="navLabel" aria-label="Portfolio sections">
+      <a class="tab" href="#projects" id="tab-projects" data-tab="projects" data-i18n="tabProjects">Projects</a>
+      <a class="tab" href="#experience" id="tab-experience" data-tab="experience" data-i18n="tabExperience">Experience</a>
+      <a class="tab" href="#about" id="tab-about" data-tab="about" data-i18n="tabAbout">About</a>
+      <a class="tab" href="#stack" id="tab-stack" data-tab="stack" data-i18n="tabStack">Skills</a>
+      <a class="tab" href="#contact" id="tab-contact" data-tab="contact" data-i18n="tabContact">Contact</a>
     </nav>
 
-    <!-- Tab panels: content driven by the active tab -->
-    <main class="tab-content" aria-live="polite">
-      <!-- About: summary, education, and goals -->
-      <section class="tab-panel" id="about" role="tabpanel" aria-labelledby="tab-about" data-panel="about">
-        <div class="panel-grid">
-          <div class="card">
-            <h3 data-i18n="aboutHeading">About me</h3>
-            <p data-i18n="aboutBody1">
-              I’m a career-changing software developer with a strong analytical background from the finance industry.
-            </p>
-            <p data-i18n="aboutBody2">
-              I bring a structured, detail-oriented approach to software development, with a growing focus on backend systems, data handling, and clean interfaces between components.
-            </p>
-            <p data-i18n="aboutBody3">
-              I’ve worked with both start-ups and established companies in local and international contexts, and I’ve had the opportunity to study the business logic of many organizations through an investor’s lens.
-            </p>
-            <p data-i18n="aboutBody4">
-              I believe that a deep understanding of business context helps me build software that is more relevant and intuitive for end users.
-            </p>
-            <img
-              src="assets/img/martti-img.png"
-              alt="Portrait of Martti Koivisto"
-              class="about-photo"
-              width="1024"
-              height="1024"
-              loading="lazy"
-              decoding="async"
-            >
-          </div>
-          <div class="card">
-            <h3 data-i18n="educationHeading">Education</h3>
-            <div class="mini-timeline">
-              <div class="timeline-item">
-                <span data-i18n="education1Meta">10/2025 – Present</span>
-                <h4 data-i18n="education1Title">kood/Sisu — Full-Stack Software Development</h4>
-                <p data-i18n="education1Body">Peer-reviewed program using Go, SQL, and JavaScript with real-world datasets.</p>
-              </div>
-              <div class="timeline-item">
-                <span data-i18n="education2Meta">04/2025 – 07/2025</span>
-                <h4 data-i18n="education2Title">Harvard University — CS50x</h4>
-                <p data-i18n="education2Body">Strong foundation in algorithms, memory, and data structures with projects in C, Python, SQL, and web.</p>
-              </div>
-              <div class="timeline-item">
-                <span data-i18n="education3Meta">10/2018 – 09/2019</span>
-                <h4 data-i18n="education3Title">Lancaster University — Postgraduate Diploma in Finance</h4>
-                <p data-i18n="education3Body">Final project in Python: scraping, external data fetching, and valuation models.</p>
-              </div>
-              <div class="timeline-item">
-                <span data-i18n="education4Meta">09/2015 – 08/2018</span>
-                <h4 data-i18n="education4Title">Católica Lisbon School of Business & Economics — BSc Management</h4>
-                <p data-i18n="education4Body">International exposure and business fundamentals.</p>
-              </div>
-            </div>
-          </div>
-          <div class="card middle-divider-card">
-            <div class="card-section">
-              <h3 data-i18n="howIWorkHeading">How I work</h3>
-              <p class="testimonial-values" data-i18n="howIWorkValues">Curiosity | Humility | Team-first</p>
-              <p class="testimonial-quote" data-i18n="howIWorkQuote">
-                "Fantastic collaboration experience throughout. Attention to details and the drive to learn and make it better is there. 100 % reliable and dedicated to the project."
-              </p>
-              <p class="testimonial-source" data-i18n="howIWorkSource">-Peer review, student project</p>
-            </div>
-            <hr class="card-divider" aria-hidden="true">
-            <div class="card-section">
-              <h3 class="split-section-heading" data-i18n="lookingHeading">What I’m looking for</h3>
-              <ul class="list">
-                <li data-i18n="lookingItem1">Junior Software Developer / Software Engineer roles</li>
-                <li data-i18n="lookingItem2">Teams with code reviews, mentorship, and real ownership</li>
-                <li data-i18n="lookingItem3">Opportunities to grow in backend, systems-level, and embedded software</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Projects: cards filtered by tech pills -->
-      <section class="tab-panel" id="projects" role="tabpanel" aria-labelledby="tab-projects" data-panel="projects" hidden>
+    <!-- Tab panels -->
+    <main>
+      <!-- Projects: three featured projects and a filterable archive -->
+      <section id="projects" class="tab-panel" data-panel="projects">
         <div class="section-title">
-          <h3 data-i18n="projectsHeading">Selected projects</h3>
+          <h2 data-i18n="projectsHeading">Selected projects</h2>
+          <button type="button" data-i18n-aria="filter" aria-label="Filter by tech" class="filter-toggle" hidden aria-expanded="false" aria-controls="filters"><svg class="icon filter" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h5m4 0h11M2 17h11m4 0h5M11 7a2 2 0 1 1-4 0 2 2 0 0 1 4 0M17 17a2 2 0 1 1-4 0 2 2 0 0 1 4 0"/></svg><span data-i18n="filter">Filter by tech</span></button>
+        </div>
+        <div id="filters" class="tags" hidden>
+          <button type="button" data-clear data-i18n="all">All</button>
+          <button type="button" data-tech="go">Go</button>
+          <button type="button" data-tech="javascript">JavaScript</button>
+          <button type="button" data-tech="typescript">TypeScript</button>
+          <button type="button" data-tech="react">React</button>
+          <button type="button" data-tech="node">Node.js</button>
+          <button type="button" data-tech="python">Python</button>
+          <button type="button" data-tech="sql">SQL</button>
+          <button type="button" data-tech="rest-api">REST APIs</button>
+          <button type="button" data-tech="docker">Docker</button>
+        </div>
+        <div class="results" hidden>
+          <span role="status"></span>
+          <button type="button" data-clear data-i18n="clear">Clear filter</button>
         </div>
         <div class="projects-grid">
-          <!-- Project: Istekki Hackathon -->
-          <article class="card project-card" data-tags="javascript imap gmail teamwork">
-            <h4 data-i18n="projectTitle8">Istekki Hackathon</h4>
-            <p class="project-meta" data-i18n="projectMeta8">Hackathon • Node.js • Email monitoring</p>
-            <p data-i18n="projectDesc8">
-              Built an email monitoring service with a mock IMAP server and a Gmail integration for demonstration.
-            </p>
-            <ul class="tag-list stack-tags">
-              <li><button class="tag-link" type="button" data-tech="javascript">JavaScript</button></li>
-              <li><button class="tag-link" type="button" data-tech="imap">IMAP</button></li>
-              <li><button class="tag-link" type="button" data-tech="gmail">Gmail</button></li>
-              <li><button class="tag-link" type="button" data-tech="teamwork">Teamwork</button></li>
-            </ul>
-          </article>
-          <!-- Project: Literary Lions -->
-          <article class="card project-card" data-tags="go sql sqlite docker teamwork rest-api">
-            <h4 data-i18n="projectTitle3">Literary Lions Forum</h4>
-            <p class="project-meta" data-i18n="projectMeta3">kood/Sisu • Go • SQLite</p>
-            <p data-i18n="projectDesc3">
-              Full-stack discussion forum with posts, comments, reactions, search, and bcrypt authentication.
-            </p>
-            <a class="project-link" href="literary-lions/" data-i18n="projectLinkLabel">View README</a>
-            <ul class="tag-list stack-tags">
-              <li><button class="tag-link" type="button" data-tech="go">Go</button></li>
-              <li><button class="tag-link" type="button" data-tech="sqlite">SQLite</button></li>
-              <li><button class="tag-link" type="button" data-tech="docker">Docker</button></li>
-              <li><button class="tag-link" type="button" data-tech="rest-api">REST API</button></li>
-            </ul>
-          </article>
-          <!-- Project: Portfolio website -->
-          <article class="card project-card" data-tags="javascript github-pages aria animations dns">
-            <h4 data-i18n="projectTitle5">Portfolio website</h4>
-            <p class="project-meta" data-i18n="projectMeta5">markka.net • HTML/CSS/JS</p>
-            <p data-i18n="projectDesc5">
-              Static portfolio with theme + language toggles, tabbed navigation, and accessibility-first layout.
-            </p>
-            <a class="project-link" href="docs/" data-i18n="projectLinkLabel">View README</a>
-            <ul class="tag-list stack-tags">
-              <li><button class="tag-link" type="button" data-tech="github-pages">GitHub Pages</button></li>
-              <li><button class="tag-link" type="button" data-tech="aria">ARIA</button></li>
-              <li><button class="tag-link" type="button" data-tech="animations">Animations</button></li>
-            </ul>
-          </article>
-          <!-- Project: Documtec Search Insights -->
-          <article class="card project-card" data-tags="elasticsearch data-pipelines teamwork">
-            <h4 data-i18n="projectTitle1">Documtec Search Insights</h4>
-            <p class="project-meta" data-i18n="projectMeta1">Hackathon • Elasticsearch • Real-world data</p>
-            <p data-i18n="projectDesc1">
-              Built a search-driven insight tool on production-like data. Placed 2nd in the kood/Sisu × Documtec hackathon.
-            </p>
-            <ul class="tag-list stack-tags">
-              <li><button class="tag-link" type="button" data-tech="elasticsearch">Elasticsearch</button></li>
-              <li><button class="tag-link" type="button" data-tech="data-pipelines">Data pipelines</button></li>
-              <li><button class="tag-link" type="button" data-tech="teamwork">Teamwork</button></li>
-            </ul>
-          </article>
-          <!-- Project: Stations Pathfinder -->
-          <article class="card project-card" data-tags="go algorithms image-output teamwork">
-            <h4 data-i18n="projectTitle4">Stations Pathfinder</h4>
-            <p class="project-meta" data-i18n="projectMeta4">kood/Sisu • CLI • Visualization</p>
-            <p data-i18n="projectDesc4">
-              Multi-train routing tool with BFS, DFS, Dijkstra & A* algorithms and PNG map rendering for solutions.
-            </p>
-            <a class="project-link" href="stations/" data-i18n="projectLinkLabel">View README</a>
-            <ul class="tag-list stack-tags">
-              <li><button class="tag-link" type="button" data-tech="go">Go</button></li>
-              <li><button class="tag-link" type="button" data-tech="algorithms">Algorithms</button></li>
-              <li><button class="tag-link" type="button" data-tech="image-output">Image output</button></li>
-            </ul>
-          </article>
-          <!-- Project: Raspberry Pi home server -->
-          <article class="card project-card" data-tags="raspberry-pi dns linux">
-            <h4 data-i18n="projectTitle6">Raspberry Pi home server</h4>
-            <p class="project-meta" data-i18n="projectMeta6">Pi-hole • Networking</p>
-            <p data-i18n="projectDesc6">
-              Always-on DNS sinkhole with network-wide ad blocking and a web-based admin dashboard.
-            </p>
-            <a class="project-link" href="pi-hole/" data-i18n="projectLinkLabel">View README</a>
-            <ul class="tag-list stack-tags">
-              <li><button class="tag-link" type="button" data-tech="raspberry-pi">Raspberry Pi</button></li>
-              <li><button class="tag-link" type="button" data-tech="dns">DNS</button></li>
-              <li><button class="tag-link" type="button" data-tech="linux">Linux</button></li>
-            </ul>
-          </article>
-          <!-- Project: Homelab infrastructure -->
-          <article class="card project-card" data-tags="homelab docker raspberry-pi linux networking monitoring cloudflare wireguard">
-            <h4 data-i18n="projectTitle9">Homelab infrastructure</h4>
-            <p class="project-meta" data-i18n="projectMeta9">Self-hosted • Multiple devices • Docker</p>
-            <p data-i18n="projectDesc9">
-              Documented and operated a multi-device home infrastructure spanning Docker hosts, a Raspberry Pi, and a desktop, with networking, remote access, and service monitoring.
-            </p>
-            <a class="project-link" href="https://github.com/Browleri/documentation-repo" rel="noopener noreferrer" data-i18n="projectLinkLabel">View README</a>
-            <ul class="tag-list stack-tags">
-              <li><button class="tag-link" type="button" data-tech="homelab">Homelab</button></li>
-              <li><button class="tag-link" type="button" data-tech="docker">Docker</button></li>
-              <li><button class="tag-link" type="button" data-tech="raspberry-pi">Raspberry Pi</button></li>
-              <li><button class="tag-link" type="button" data-tech="networking">Networking</button></li>
-              <li><button class="tag-link" type="button" data-tech="monitoring">Monitoring</button></li>
-            </ul>
+          <!-- Project: MediStudy -->
+          <article class="project-card medi" data-tags="typescript react node sqlite docker sql fastify">
+            <div class="study-preview">
+              <span class="demo-label" data-i18n="demo">Demo data</span>
+              <img src="medistudy/topics.png" width="1020" height="678" data-i18n-alt="heat" alt="MediStudy’s topic mastery view with simulated data" />
+              <img src="medistudy/home.png" width="410" height="790" data-i18n-alt="mobile" alt="Mobile study plan with simulated data" />
+            </div>
+            <div class="project-copy">
+              <p class="eyebrow" data-i18n="mediType">Personal project · 2026</p>
+              <h3>MediStudy</h3>
+              <p data-i18n="mediBody">My wife could mark each answer as a guess, uncertain or certain. If she was sure and got it wrong, the app moved that question to the front of her review queue.</p>
+              <div class="tags">
+                <button type="button" data-tech="typescript" disabled>TypeScript</button>
+                <button type="button" data-tech="react" disabled>React</button>
+                <button type="button" data-tech="node" disabled>Node.js</button>
+                <button type="button" data-tech="sqlite" disabled>SQLite</button>
+                <button type="button" data-tech="docker" disabled>Docker</button>
+              </div>
+              <div class="links"><a class="project-link" href="medistudy/"><span data-i18n="linkCase">Read the case study</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div>
+            </div>
           </article>
           <!-- Project: Airthings Monitor -->
-          <article class="card project-card" data-tags="go react typescript raspberry-pi bluetooth sqlite systemd">
-            <h4 data-i18n="projectTitle10">Airthings Monitor</h4>
-            <p class="project-meta" data-i18n="projectMeta10">Raspberry Pi • Go • React/TypeScript</p>
-            <p data-i18n="projectDesc10">
-              Built a self-hosted indoor air-quality monitor with BLE sensor readings, SQLite history, threshold-aware charts, and notifications.
-            </p>
-            <a class="project-link" href="https://github.com/Browleri/airthings-monitor" rel="noopener noreferrer" data-i18n="projectLinkLabel">View README</a>
-            <ul class="tag-list stack-tags">
-              <li><button class="tag-link" type="button" data-tech="go">Go</button></li>
-              <li><button class="tag-link" type="button" data-tech="react">React</button></li>
-              <li><button class="tag-link" type="button" data-tech="typescript">TypeScript</button></li>
-              <li><button class="tag-link" type="button" data-tech="raspberry-pi">Raspberry Pi</button></li>
-            </ul>
-          </article>
-          <!-- Project: Cars viewer -->
-          <article class="card project-card" data-tags="go json rest-api teamwork data-pipelines">
-            <h4 data-i18n="projectTitle7">Cars viewer</h4>
-            <p class="project-meta" data-i18n="projectMeta7">kood/Sisu • Go • API integration</p>
-            <p data-i18n="projectDesc7">
-              Web interface that consumes an external cars API for browsing, comparing, and recommendations.
-            </p>
-            <a class="project-link" href="cars/" data-i18n="projectLinkLabel">View README</a>
-            <ul class="tag-list stack-tags">
-              <li><button class="tag-link" type="button" data-tech="go">Go</button></li>
-              <li><button class="tag-link" type="button" data-tech="json">JSON</button></li>
-              <li><button class="tag-link" type="button" data-tech="rest-api">REST API</button></li>
-            </ul>
+          <article class="project-card air" data-tags="go react typescript raspberry-pi sqlite bluetooth sql systemd">
+            <img loading="lazy" src="assets/img/airthings.png" width="1240" height="815" data-i18n-alt="airPic" alt="Indoor air dashboard with simulated readings" />
+            <div class="project-copy">
+              <h3>Airthings Monitor <span class="demo-label" data-i18n="demo">Demo data</span></h3>
+              <p data-i18n="airBody">I wanted to keep my home air quality history on my own hardware. A Go service reads the sensor over Bluetooth, and SQLite writes to a USB drive to reduce wear on the Pi’s microSD card.</p>
+              <div class="tags">
+                <button type="button" data-tech="go" disabled>Go</button>
+                <button type="button" data-tech="react" disabled>React</button>
+                <button type="button" data-tech="typescript" disabled>TypeScript</button>
+                <button type="button" data-tech="raspberry-pi" disabled>Raspberry Pi</button>
+                <button type="button" data-tech="sqlite" disabled>SQLite</button>
+              </div>
+              <div class="links"><a class="project-link" href="https://github.com/Browleri/airthings-monitor"><span data-i18n="linkSource">View on GitHub</span><svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+            </div>
           </article>
           <!-- Project: Fund-O-Matic -->
-          <article class="card project-card" data-tags="python flask chart-js sql javascript">
-            <h4 data-i18n="projectTitle2">Fund-O-Matic</h4>
-            <p class="project-meta" data-i18n="projectMeta2">CS50x final project • Flask • SQLite</p>
-            <p data-i18n="projectDesc2">
-              Web app to plan private-market fund commitments and forecast cashflows using simple investment phase logic.
-            </p>
-            <a class="project-link" href="fund-o-matic/" data-i18n="projectLinkLabel">View README</a>
-            <ul class="tag-list stack-tags">
-              <li><button class="tag-link" type="button" data-tech="python">Python</button></li>
-              <li><button class="tag-link" type="button" data-tech="flask">Flask</button></li>
-              <li><button class="tag-link" type="button" data-tech="chart-js">Chart.js</button></li>
-            </ul>
+          <article class="project-card fund" data-tags="python flask sqlite chart-js sql javascript">
+            <img loading="lazy" src="fund-o-matic/fund-o-matic.png" width="1200" height="715" data-i18n-alt="fundPic" alt="Fund-O-Matic portfolio cash flow chart" />
+            <div class="project-copy">
+              <h3>Fund-O-Matic</h3>
+              <p data-i18n="fundBody">In private equity, investors commit capital before they know exactly when it will be needed. For my CS50x final project, I modelled those cash flows using evenly spaced payments and charted the portfolio totals.</p>
+              <div class="tags">
+                <button type="button" data-tech="python" disabled>Python</button>
+                <button type="button" data-tech="flask" disabled>Flask</button>
+                <button type="button" data-tech="sqlite" disabled>SQLite</button>
+                <button type="button" data-tech="chart-js" disabled>Chart.js</button>
+              </div>
+              <div class="links"><a class="project-link" href="fund-o-matic/"><span data-i18n="linkRead">Project notes</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a><a class="project-link" href="https://youtu.be/ldGxrPLuj5o"><span data-i18n="linkDemo">Watch demo</span><svg class="icon external" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+            </div>
           </article>
         </div>
+        <details class="archive">
+          <summary data-i18n="more">Other projects (8)</summary>
+          <div class="projects-grid">
+            <!-- Project: Stations Pathfinder -->
+            <article class="project-card stations" data-tags="go algorithms image-output teamwork">
+              <div class="project-copy">
+                <h3>Stations Pathfinder</h3>
+                <p data-i18n="stationsBody">Our team built two routing engines for a rail network. The simulator checks for station conflicts and draws the routes on a map. We tested both engines with up to 100 trains.</p>
+                <div class="tags">
+                  <button type="button" data-tech="go" disabled>Go</button>
+                  <button type="button" data-tech="algorithms" data-i18n="algorithms" disabled>Algorithms</button>
+                </div>
+                <div class="links"><a class="project-link" href="stations/"><span data-i18n="linkRead">Project notes</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div>
+              </div>
+            </article>
+            <!-- Project: Documtec Search Insights -->
+            <article class="project-card documtec" data-tags="elasticsearch data-pipelines teamwork">
+              <div class="project-copy">
+                <h3>Documtec Search Insights</h3>
+                <p data-i18n="documtecBody">Our team used Elasticsearch to explore a dataset at the kood/Sisu × Documtec hackathon. We finished second.</p>
+                <div class="tags">
+                  <button type="button" data-tech="elasticsearch" disabled>Elasticsearch</button>
+                </div>
+              </div>
+            </article>
+            <!-- Project: Home lab -->
+            <article class="project-card lab" data-tags="docker raspberry-pi linux homelab monitoring networking">
+              <div class="project-copy">
+                <h3 data-i18n="labTitle">Home lab</h3>
+                <p data-i18n="labBody">I run MediStudy in Docker at home and collect air quality data on a Raspberry Pi. I monitor the services, document the network and automate backups of the study database.</p>
+                <div class="tags">
+                  <button type="button" data-tech="docker" disabled>Docker</button>
+                  <button type="button" data-tech="raspberry-pi" disabled>Raspberry Pi</button>
+                  <button type="button" data-tech="linux" disabled>Linux</button>
+                </div>
+              </div>
+            </article>
+            <!-- Project: Literary Lions Forum -->
+            <article class="project-card lions" data-tags="go sqlite docker rest-api sql teamwork">
+              <div class="project-copy">
+                <h3>Literary Lions Forum</h3>
+                <p data-i18n="lionsBody">We built a forum with accounts, posts, comments and search. SQLite stores the discussions and bcrypt hashes passwords.</p>
+                <div class="tags">
+                  <button type="button" data-tech="go" disabled>Go</button>
+                  <button type="button" data-tech="sqlite" disabled>SQLite</button>
+                  <button type="button" data-tech="docker" disabled>Docker</button>
+                  <button type="button" data-tech="rest-api" disabled>REST APIs</button>
+                </div>
+                <div class="links"><a class="project-link" href="literary-lions/"><span data-i18n="linkRead">Project notes</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div>
+              </div>
+            </article>
+            <!-- Project: Istekki Hackathon -->
+            <article class="project-card istekki" data-tags="javascript node imap gmail teamwork">
+              <div class="project-copy">
+                <h3>Istekki Hackathon</h3>
+                <p data-i18n="istekkiBody">We tested an email monitoring service against a mock IMAP server and connected it to Gmail for the demo.</p>
+                <div class="tags">
+                  <button type="button" data-tech="javascript" disabled>JavaScript</button>
+                  <button type="button" data-tech="node" disabled>Node.js</button>
+                  <button type="button" data-tech="imap" disabled>IMAP</button>
+                </div>
+              </div>
+            </article>
+            <!-- Project: Pi-hole -->
+            <article class="project-card pi" data-tags="raspberry-pi dns linux">
+              <div class="project-copy">
+                <h3>Pi-hole</h3>
+                <p data-i18n="piBody">A power cut corrupted my Pi’s microSD card. I moved Pi-hole’s databases to USB storage and put logs in RAM to cut down on writes.</p>
+                <div class="tags">
+                  <button type="button" data-tech="raspberry-pi" disabled>Raspberry Pi</button>
+                  <button type="button" data-tech="dns" disabled>DNS</button>
+                  <button type="button" data-tech="linux" disabled>Linux</button>
+                </div>
+                <div class="links"><a class="project-link" href="pi-hole/"><span data-i18n="linkRead">Project notes</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div>
+              </div>
+            </article>
+            <!-- Project: Cars Viewer -->
+            <article class="project-card cars" data-tags="go json rest-api teamwork">
+              <div class="project-copy">
+                <h3>Cars Viewer</h3>
+                <p data-i18n="carsBody">We built a comparison tool on top of a car catalogue API. The app suggests models based on the cars a visitor has already viewed.</p>
+                <div class="tags">
+                  <button type="button" data-tech="go" disabled>Go</button>
+                  <button type="button" data-tech="json" disabled>JSON</button>
+                  <button type="button" data-tech="rest-api" disabled>REST APIs</button>
+                </div>
+                <div class="links"><a class="project-link" href="cars/"><span data-i18n="linkRead">Project notes</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div>
+              </div>
+            </article>
+            <!-- Project: markka.net -->
+            <article class="project-card portfolio" data-tags="javascript github-pages aria dns">
+              <div class="project-copy">
+                <h3>markka.net</h3>
+                <p data-i18n="portfolioBody">I used this bilingual portfolio to explore working with Codex, from the first layouts to testing the site on small screens.</p>
+                <div class="tags">
+                  <button type="button" data-tech="javascript" disabled>JavaScript</button>
+                  <button type="button" data-tech="github-pages" disabled>GitHub Pages</button>
+                </div>
+                <div class="links"><a class="project-link" href="docs/"><span data-i18n="linkRead">Project notes</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a></div>
+              </div>
+            </article>
+          </div>
+        </details>
       </section>
 
-      <!-- Experience: work history and leadership roles -->
-      <section class="tab-panel" id="experience" role="tabpanel" aria-labelledby="tab-experience" data-panel="experience" hidden>
-        <div class="experience-grid">
-          <div class="card">
-            <h3 data-i18n="experienceHeading">Professional experience</h3>
-            <div class="mini-timeline">
-              <div class="timeline-item">
-                <span data-i18n="experience3Meta">06/2026 – Present</span>
-                <h4 data-i18n="experience3Title">Junior Developer — PlantSys</h4>
-                <p data-i18n="experience3Body">
-                  Assisting with the maintenance of current SaaS products and developing a new core SaaS system.
-                </p>
-              </div>
-              <div class="timeline-item">
-                <span data-i18n="experience1Meta">07/2020 – 09/2025</span>
-                <h4 data-i18n="experience1Title">Investment Analyst — Conficap Oy</h4>
-                <p data-i18n="experience1Body">
-                  Investment and portfolio analysis across asset classes, plus internal tools and data workflows to support decision-making.
-                </p>
-              </div>
-              <div class="timeline-item">
-                <span data-i18n="experience2Meta">10/2019 – 05/2020</span>
-                <h4 data-i18n="experience2Title">Finance Roles — London</h4>
-                <p data-i18n="experience2Body">
-                  Early-career roles in financial analysis and reporting in fast-paced environments.
-                </p>
-              </div>
+      <!-- Experience -->
+      <section id="experience" class="tab-panel" data-panel="experience">
+        <h2 data-i18n="experienceHeading">Work experience</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="date" data-i18n="experience3Meta">06/2026 – present</span>
+            <div>
+              <h3 data-i18n="experience3Title">Junior Software Developer · PlantSys / Documtec</h3>
+              <p data-i18n="experience3Body">I work on PlantSys, a platform for monitoring industrial processes, and on Möyhy, which supports the next generation of PlantSys.</p>
             </div>
           </div>
-          <div class="card">
-            <h3 data-i18n="leadershipHeading">Leadership & responsibility</h3>
-            <div class="mini-timeline">
-              <div class="timeline-item">
-                <span data-i18n="leadership1Meta">01/2022 – Present</span>
-                <h4 data-i18n="leadership1Title">Co-Founder — Suomen Metsä</h4>
-                <p data-i18n="leadership1Body">
-                  Organized fundraising and operations; raised ~€100k to protect forest with focus on biodiversity.
-                </p>
-              </div>
-              <div class="timeline-item">
-                <span data-i18n="leadership2Meta">11/2021 – 10/2024</span>
-                <h4 data-i18n="leadership2Title">Board Member — E3 Innovations Oy</h4>
-                <p data-i18n="leadership2Body">
-                  Vehicle data analytics startup exposure to business and fund raising strategy.
-                </p>
-              </div>
-              <div class="timeline-item">
-                <span data-i18n="leadership3Meta">03/2018 – Present</span>
-                <h4 data-i18n="leadership3Title">Board Member — Are Oy & Conficap Oy</h4>
-                <p data-i18n="leadership3Body">
-                  Participated in strategy, performance evaluation, and international expansion discussions.
-                </p>
-              </div>
+          <div class="timeline-item">
+            <span class="date" data-i18n="experience1Meta">07/2020 – 09/2025</span>
+            <div>
+              <h3 data-i18n="experience1Title">Investment Analyst · Conficap Oy</h3>
+              <p data-i18n="experience1Body">I analysed investments across asset classes and built internal tools for portfolio analysis and reporting.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="date" data-i18n="experience2Meta">10/2019 – 05/2020</span>
+            <div>
+              <h3 data-i18n="experience2Title">Finance roles · London</h3>
+              <p data-i18n="experience2Body">I worked in financial analysis and reporting.</p>
+            </div>
+          </div>
+        </div>
+        <h2 data-i18n="leadershipHeading">Board roles and other commitments</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="date" data-i18n="conficapMeta">09/2022 – present</span>
+            <div>
+              <h3 data-i18n="conficapTitle">Board Member · Conficap Oy</h3>
+              <p data-i18n="conficapBody">I served as a deputy board member from March 2021 until September 2022.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="date" data-i18n="leadership1Meta">01/2022 – present</span>
+            <div>
+              <h3 data-i18n="leadership1Title">Co-founder · Suomen Metsä</h3>
+              <p data-i18n="leadership1Body">We raised about €100,000 to buy and protect forest land in Finland.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="date" data-i18n="leadership2Meta">11/2021 – 10/2024</span>
+            <div>
+              <h3 data-i18n="leadership2Title">Board Member · E3 Innovations Oy</h3>
+              <p data-i18n="leadership2Body">Board work at a vehicle data startup covered business strategy and fundraising.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="date" data-i18n="leadership3Meta">03/2018 – present</span>
+            <div>
+              <h3 data-i18n="leadership3Title">Board Member · ARE Oy</h3>
+              <p data-i18n="leadership3Body">Board work covering strategy, performance and international expansion.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- Stack: skills and tools detail -->
-      <section class="tab-panel" id="stack" role="tabpanel" aria-labelledby="tab-stack" data-panel="stack" hidden>
-        <div class="panel-grid">
-          <div class="card">
-            <h3 data-i18n="stackHeading1">Languages</h3>
-            <ul class="tag-list">
-              <li>Go</li>
-              <li>JavaScript</li>
-              <li>TypeScript</li>
-              <li>Python</li>
-              <li>SQL</li>
-              <li>C (foundations)</li>
-            </ul>
+      <!-- About -->
+      <section id="about" class="tab-panel" data-panel="about">
+        <h2 data-i18n="aboutHeading">About me</h2>
+        <div class="about">
+          <div>
+            <p data-i18n="aboutBody1">I used Python in my finance studies to gather data for company valuations. Later, as an investment analyst, I built tools to help with portfolio analysis. Eventually I decided to make software development my day job.</p>
+            <p data-i18n="aboutBody2">I’m especially interested in backend services and in how software interacts with physical devices. At home, I experiment with both on a Raspberry Pi.</p>
           </div>
-          <div class="card">
-            <h3 data-i18n="stackHeading2">Web & backend</h3>
-            <ul class="list">
-              <li data-i18n="stackItemWeb1">REST APIs and backend services in Go</li>
-              <li data-i18n="stackItemWeb2">Frontend fundamentals (HTML, CSS, JavaScript, TypeScript, React)</li>
-              <li data-i18n="stackItemWeb3">Clean interfaces between components</li>
-            </ul>
+          <blockquote>
+            <p data-i18n="howIWorkQuote">"Fantastic collaboration experience throughout. Attention to details and the drive to learn and make it better is there. 100 % reliable and dedicated to the project."</p>
+            <cite data-i18n="howIWorkSource">Peer feedback on a student project</cite>
+          </blockquote>
+        </div>
+        <h2 data-i18n="educationHeading">Education</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="date" data-i18n="education1Meta">10/2025 – present</span>
+            <div>
+              <h3 data-i18n="education1Title">kood/Sisu — Full-Stack Software Development</h3>
+              <p data-i18n="education1Body">Project-based training in Go, SQL and JavaScript. My average peer review score was 4.9/5 across 27 reviewers.</p>
+            </div>
           </div>
-          <div class="card">
-            <h3 data-i18n="stackHeading3">Databases & search</h3>
-            <ul class="list">
-              <li data-i18n="stackItemDb1">Relational databases and SQL schema design</li>
-              <li data-i18n="stackItemDb2">Elasticsearch (hands-on project experience)</li>
-              <li data-i18n="stackItemDb3">Data modeling and querying</li>
-            </ul>
+          <div class="timeline-item">
+            <span class="date" data-i18n="education2Meta">04/2025 – 07/2025</span>
+            <div>
+              <h3 data-i18n="education2Title">CS50x · Harvard University</h3>
+              <p data-i18n="education2Body">For my final project I built Fund-O-Matic using Python, Flask and SQLite.</p>
+            </div>
           </div>
-          <div class="card">
-            <h3 data-i18n="stackHeading4">Tools & practices</h3>
-            <ul class="list">
-              <li data-i18n="stackItemTools1">Git & GitHub, peer code reviews</li>
-              <li data-i18n="stackItemTools2">Command-line tooling and debugging</li>
-              <li data-i18n="stackItemTools3">Basic system design and collaboration habits</li>
-            </ul>
+          <div class="timeline-item">
+            <span class="date" data-i18n="education3Meta">10/2018 – 09/2019</span>
+            <div>
+              <h3 data-i18n="education3Title">Lancaster University — Postgraduate Diploma in Finance</h3>
+              <p data-i18n="education3Body">My final project used Python to collect financial data and model equity valuations.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="date" data-i18n="education4Meta">09/2015 – 08/2018</span>
+            <div>
+              <h3 data-i18n="education4Title">Católica Lisbon School of Business & Economics — BSc Management</h3>
+              <p data-i18n="education4Body">I also studied in the Netherlands and the UK and interned in India.</p>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- Contact: intro + message form -->
-      <section class="tab-panel" id="contact" role="tabpanel" aria-labelledby="tab-contact" data-panel="contact" hidden>
+      <!-- Skills -->
+      <section id="stack" class="tab-panel" data-panel="stack">
+        <h2 data-i18n="stackHeading">Skills in practice</h2>
+        <div class="skills">
+          <div><h3 data-i18n="backendHeading">Backend and data</h3><p data-i18n="backendInfo">Go, Node.js, Fastify, Python, Flask, SQL, SQLite, Drizzle ORM and Elasticsearch.</p></div>
+          <div><h3 data-i18n="frontendHeading">Web and mobile</h3><p data-i18n="frontendInfo">TypeScript, JavaScript, React, HTML and CSS. MediStudy uses IndexedDB to save answers when the connection drops.</p></div>
+          <div><h3 data-i18n="aiHeading">AI integration</h3><p data-i18n="aiInfo">Anthropic API, source-linked tutoring, review of generated questions and usage limits in MediStudy.</p></div>
+          <div><h3 data-i18n="opsHeading">Testing and operations</h3><p data-i18n="opsInfo">Vitest, Playwright, Go tests, Git, code reviews, Docker, Linux and Raspberry Pi.</p></div>
+        </div>
+        <a class="project-link" href="#projects" data-tab-link="projects"><span data-i18n="ctaProjects">View projects</span><svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="tab-panel" data-panel="contact">
+        <h2 data-i18n="contactHeading">Get in touch</h2>
         <div class="contact-grid">
-          <div class="contact-list">
-            <div class="card">
-              <h3 data-i18n="contactHeading">Let’s connect</h3>
-              <p data-i18n="contactBody">
-                I’m open to junior roles where I can grow in a professional engineering environment and contribute to production-quality code.
-              </p>
-            </div>
-            <div class="contact-item">
-              <strong data-i18n="contactLocationLabel">Location</strong>
-              <div data-i18n="contactLocationValue">Helsinki, Finland (open to remote)</div>
-            </div>
-            <div class="contact-item">
-              <strong data-i18n="contactLinkedInLabel">LinkedIn</strong>
-              <div><a href="https://www.linkedin.com/in/marttikoivisto" rel="noopener noreferrer">linkedin.com/in/marttikoivisto</a></div>
-            </div>
-            <div class="contact-item">
-              <strong data-i18n="contactWebsiteLabel">Website</strong>
-              <div><a href="/">markka.net</a></div>
-            </div>
+          <div>
+            <p data-i18n="contactBody">I’m based in Helsinki. You can write to me in English or Finnish.</p>
+            <div class="links"><a href="https://github.com/Browleri"><svg class="icon github" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 22v-3c-3.5 1-4-1.5-5-2m11 5v-4c0-1-.3-1.7-1-2 3.2-.4 6-1.7 6-6 0-1.4-.5-2.5-1.3-3.4.3-1 .4-2.1-.1-3.5-1.4 0-2.7.7-3.7 1.3a11 11 0 0 0-5.8 0C8 3.7 6.7 3 5.4 3c-.5 1.4-.4 2.6-.1 3.6C4.5 7.5 4 8.6 4 10c0 4.3 2.8 5.6 6 6-.6.3-1 1-1 2v1"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/marttikoivisto/"><svg class="icon linkedin" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zM7 10v7m0-10v.1M11 17v-7m0 3c0-4 6-4 6 0v4"/></svg>LinkedIn</a></div>
           </div>
-          <div class="card" id="contact-form">
-            <h3 data-i18n="contactFormHeading">Send a message</h3>
-            <form
-              action="https://formspree.io/f/mqeeegvl"
-              method="POST"
-            >
-              <div>
-                <label for="name" data-i18n="contactNameLabel">Name</label>
-                <input id="name" type="text" name="name" placeholder="Your name" required data-i18n-placeholder="contactNamePlaceholder" />
-              </div>
-              <div>
-                <label for="email" data-i18n="contactEmailLabel">Email</label>
-                <input id="email" type="email" name="email" placeholder="you@email.com" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" required data-i18n-placeholder="contactEmailPlaceholder" />
-              </div>
-              <div>
-                <label for="message" data-i18n="contactMessageLabel">Message</label>
-                <textarea id="message" name="message" placeholder="Tell me about the role or project." required data-i18n-placeholder="contactMessagePlaceholder"></textarea>
-              </div>
-              <button class="btn primary" type="submit" data-i18n="contactSubmit">Send message</button>
-            </form>
-          </div>
+          <form action="https://formspree.io/f/mqeeegvl" method="POST">
+            <label for="name" data-i18n="contactNameLabel">Name</label>
+            <input autocomplete="name" type="text" id="name" name="name" required data-i18n-placeholder="contactNamePlaceholder" placeholder="Your name" />
+            <label for="email" data-i18n="contactEmailLabel">Email</label>
+            <input autocomplete="email" type="email" id="email" name="email" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" required data-i18n-placeholder="contactEmailPlaceholder" placeholder="you@example.com" />
+            <label for="message" data-i18n="contactMessageLabel">Message</label>
+            <textarea rows="5" id="message" name="message" required data-i18n-placeholder="contactMessagePlaceholder" placeholder="What would you like to discuss?"></textarea>
+            <button type="submit" class="btn primary" data-i18n="contactSubmit">Send message</button>
+          </form>
         </div>
       </section>
     </main>
-
-    <!-- Footer: credits and update line -->
     <footer class="footer">
-      <div data-i18n="footerLine1">Designed and built by Martti Koivisto.</div>
-      <div data-i18n="footerLine2">markka.net — Built for GitHub Pages.</div>
+      <span>© Martti Koivisto</span>
+      <a href="docs/" data-i18n="siteNotes">How I built this site</a>
     </footer>
   </div>
-
-  <script src="assets/js/main.js"></script>
 </body>
 </html>

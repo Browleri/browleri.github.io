@@ -3,7 +3,7 @@
 Technical architecture of `markka.net`.
 
 ## 1. System overview
-`markka.net` is a static, client-rendered portfolio site deployed on GitHub Pages.
+`markka.net` is a static, progressively enhanced portfolio site deployed on GitHub Pages.
 
 There is no backend and no build step. The runtime is just:
 - HTML structure (`index.html`)
@@ -12,13 +12,17 @@ There is no backend and no build step. The runtime is just:
 
 ## 2. Repository layout
 - `index.html`
-  Single-page app shell with all sections and tab panels.
+  Portfolio content with linked sections enhanced into tabs.
+- `medistudy/index.html`
+  Bilingual case study with static demo screenshots.
+- `_layouts/default.html`
+  GitHub Pages layout for project notes.
 - `assets/css/styles.css`
-  Global design tokens, layout, component styles, responsive behavior, and animations.
+  Global design tokens, layout, component styles, responsive behavior and project layouts.
 - `assets/js/main.js`
   Language/theme state, translation application, tab switching, and tech-filter highlighting.
 - `assets/img/`
-  Portrait and visual assets (coin images, etc.).
+  Portrait and visual assets (banknote pattern, dashboard and share images).
 - `docs/`, `cars/`, `fund-o-matic/`, `literary-lions/`, `pi-hole/`, `stations/`
   Project pages and README-based content used by project links.
 - `CNAME`
@@ -35,7 +39,7 @@ The page is structured into the following high-level regions:
 Tab panels are identified via `data-panel` and mapped to tabs via `data-tab`.
 
 ### Important HTML data contracts
-- `data-i18n`, `data-i18n-placeholder`, `data-i18n-content`, `data-i18n-aria`
+- `data-i18n`, `data-i18n-placeholder`, `data-i18n-content`, `data-i18n-aria`, `data-i18n-alt`
   Translation hooks consumed by JS.
 - `data-tab`
   Tab id for switching visible panel.
@@ -52,8 +56,8 @@ Tab panels are identified via `data-panel` and mapped to tabs via `data-tab`.
 `assets/js/main.js` owns all interactive state.
 
 ### 4.1 Runtime state
-- `currentTheme`: `light | dark`
-- `currentLanguage`: `en | fi`
+- `root.dataset.theme`: `light | dark`
+- `root.lang`: `en | fi`
 - `activeTech`: current tech filter token (or `null`)
 
 ### 4.2 Initialization flow
@@ -62,7 +66,7 @@ Tab panels are identified via `data-panel` and mapped to tabs via `data-tab`.
    - theme via `prefers-color-scheme`
    - language via browser locale (`fi` if browser language starts with `fi`, else `en`)
 3. Apply language first (`setLanguage`) then theme (`setTheme`).
-4. Resolve initial tab from URL hash (fallback `about`).
+4. Resolve initial tab from URL hash (fallback `projects`).
 5. Attach event listeners for:
    - theme toggle
    - language toggle
@@ -73,24 +77,24 @@ Tab panels are identified via `data-panel` and mapped to tabs via `data-tab`.
 ### 4.3 i18n engine
 `translations` contains parallel dictionaries for `en` and `fi`.
 
-`applyTranslations()` updates:
+`setLanguage()` updates:
 - text content for `data-i18n`
 - placeholders for `data-i18n-placeholder`
 - meta/content attributes for `data-i18n-content`
-- ARIA labels for `data-i18n-aria`
+- ARIA labels for `data-i18n-aria` and image descriptions for `data-i18n-alt`
 
 Constraint: all keys used in HTML must exist in both language objects.
 
 ### 4.4 Tab switching
-`activateTab(name, setFocus, updateHash)`:
+`selectTab(name)` and `navigate(name, focus)`:
 - sets `aria-selected`
 - updates `tabIndex`
 - toggles `hidden` attribute on panels
 - optionally focuses active tab
-- optionally syncs `location.hash`
+- uses browser history for navigation and restores the selected panel on hash changes
 
 Keyboard support:
-- Left/Right arrows rotate focus/selection across tabs.
+- Left/Right arrows rotate focus/selection across tabs. Home and End select the first and last tab.
 
 ### 4.5 Tech filter highlighting
 `applyTechFilter(nextTech)`:
@@ -98,10 +102,10 @@ Keyboard support:
 - parses each card's `data-tags`
 - adds/removes:
   - `.is-highlight` on matching cards
-  - `.is-dim` on non-matching cards
+  - `hidden` on non-matching cards
 - toggles `.is-active` on matching pills
 
-If a tech pill is clicked outside Projects tab, JS activates Projects and scrolls to it.
+The filter includes archived projects. A status message reports the match count.
 
 ## 5. Styling architecture (CSS)
 `styles.css` is token-driven using CSS variables.
@@ -113,25 +117,24 @@ If a tech pill is clicked outside Projects tab, JS activates Projects and scroll
 
 ### 5.2 Component classes
 Core reusable classes:
-- Layout: `.page`, `.hero`, `.panel-grid`, `.projects-grid`, `.contact-grid`
-- Surfaces: `.card`, `.status-pill`, `.tab`, `.btn`
-- Feature states: `.project-card.is-highlight`, `.project-card.is-dim`, `.tag-link.is-active`
+- Layout: `.page`, `.hero`, `.skills`, `.projects-grid`, `.contact-grid`
+- Surfaces: `.project-card`, `.tab`, `.btn`
+- Feature states: `.project-card.is-highlight`, `.project-card[hidden]`, `[data-tech].is-active`
 
 ### 5.3 Responsive behavior
 - Mobile/tablet breakpoints optimize spacing, sticky tabs, and card layout.
-- Motion fallbacks use `@media (prefers-reduced-motion: reduce)`.
 
 ## 6. Accessibility model
 Implemented patterns:
 - Semantic tab system with `role="tablist"`, `role="tab"`, `role="tabpanel"`
 - Keyboard arrow navigation between tabs
 - `aria-selected` state synchronization
-- `aria-live="polite"` on tab content container
+- `role="status"` for matching project counts
 - Translatable ARIA labels
-- Reduced-motion support
+- Section links and project details available without JavaScript
 
 ## 7. Content and SEO integration points
-Current SEO-relevant elements are in `index.html` head:
+The home and MediStudy pages include Open Graph images and canonical URLs. Both pages use
 - localized `<title>` via `data-i18n`
 - localized `meta[name="description"]` via `data-i18n-content`
 - favicon/manifest set
@@ -163,7 +166,7 @@ Flow:
 ### Add a new filter tech
 1. Add pill button with `data-tech="token"`.
 2. Add token to relevant project cards' `data-tags`.
-3. Verify highlight/dim behavior and active pill state.
+3. Verify highlight/hide behavior and active pill state.
 
 ## 10. Known coupling points (important)
 - HTML `data-*` attributes are tightly coupled to JS selectors.
@@ -176,6 +179,6 @@ If any of the above changes, behavior breaks silently. Validate after edits.
 - Theme toggle persists across reloads.
 - Language toggle updates all translatable fields.
 - Tabs work via click, keyboard arrows, and hash links.
-- Tech pills correctly highlight/dim project cards.
+- Tech pills correctly highlight/hide project cards.
 - Mobile layout keeps spacing and sticky tab behavior intact.
-- Contact/status links route to Contact tab.
+- Contact links route to the Contact tab.

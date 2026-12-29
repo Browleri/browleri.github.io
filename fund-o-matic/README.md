@@ -1,6 +1,6 @@
 # Final project of CS50x: Fund-O-Matic 
 
-#### Video Demo:  https://youtu.be/ldGxrPLuj5o
+[Watch the video demo](https://youtu.be/ldGxrPLuj5o)
 #### Description:
 
 ![Screenshot of the program](fund-o-matic.png)

@@ -26,7 +26,6 @@ The repository also serves as a foundation for future home-server and sensor pro
 
 * Raspberry Pi OS (Lite)
 * Pi-hole
-* log2ram
 * SSH (key-based authentication)
 
 ---
@@ -52,9 +51,9 @@ Pi-hole directories are **symlinked** to the USB drive so that:
 - Recovery is fast if the SD card needs re-imaging
 
 ### Logging
-* `/var/log` is mounted in **RAM** using `log2ram`
-* Logs are synced to disk only at controlled times
-* This dramatically reduces small, frequent writes to flash storage
+* Pi-hole's query database (`pihole-FTL.db`, about 1 GB with 91 days of history) is on the USB drive, so the largest and busiest file stays off the SD card
+* Plain-text logs, including `/var/log/pihole/`, and the systemd journal remain on the SD card; they rotate daily and are small next to the query database
+* Swap uses zram (compressed RAM), so swapping does not write to the card
 
 ---
 
@@ -63,7 +62,7 @@ Pi-hole directories are **symlinked** to the USB drive so that:
 * **Static IP:** `192.168.101.12`
 * Pi-hole configured as the primary DNS server
 * DNS resolution handled by Pi-hole (`dnsmasq`)
-* Router configured to use Pi-hole for DNS
+* Pi-hole also serves DHCP for the LAN and hands itself out as the DNS server
 
 ---
 
@@ -98,22 +97,26 @@ ssh marttik@192.168.101.12
 ## Operational Notes
 
 * Pi-hole CLI commands are intended to be run with sudo
-* System logs are stored in RAM during runtime
-* USB mounts use nofail to avoid boot failures
+* USB mounts use nofail to avoid boot failures; services that need the drive stop instead of writing to the card if it is missing
+* The Pi backs up nightly with restic to a repository on another machine
 * In case of SD card failure:
   - Reflash Raspberry Pi OS
   - Reattach USB drive
   - Restore symlinks
   - Pi-hole configuration is preserved
 
-## Planned Extensions
+## Extensions
 
-* Indoor air quality monitoring (CO₂, temperature, humidity)
+Since this setup was first written:
+
+* Indoor air quality monitoring with time-series storage and a dashboard: [Airthings Monitor](https://github.com/Browleri/airthings-monitor) runs on the same Pi and stores its data on the USB drive
+* Nightly backups of the Pi-hole configuration and the sensor database
+* Secure remote access over a WireGuard VPN, whose clients use Pi-hole for DNS
+
+Still planned:
+
 * Sensor hub for multiple rooms
-* Time-series data storage and visualization
-* Optional LAN backups of Pi-hole configuration
 * Safe shutdown / UPS integration
-* Secure remote access
 
 ## Notes
 

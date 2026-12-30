@@ -74,7 +74,7 @@ The same input always produces byte-identical output, which I check by running t
 
 ## Status
 
-The game is an early prototype. It runs locally in the browser, and the whole prototype can be played through with simulated walks. The next step is a longer trial with my real treadmill walks. I plan to build it for mobile with Capacitor. It has no release and isn't hosted anywhere.
+The game is an early prototype. It runs locally in the browser and gets my walks from the companion, and I've played through the current content with real walks on the treadmill. I plan to build it for mobile with Capacitor. It has no release and isn't hosted anywhere.
 
 ## My role and the AI tools
 

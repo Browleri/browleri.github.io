@@ -37,7 +37,7 @@ Keep README focused on this repository.
   - `assets/css/styles.css` (all styling, responsive rules, animations)
   - `assets/js/main.js` (theme toggle, language toggle, tab logic, tech filtering)
 - Project subfolders (for portfolio links/readmes):
-  - `cars/`, `docs/`, `fund-o-matic/`, `literary-lions/`, `medistudy/`, `pi-hole/`, `stations/`
+  - `cars/`, `docs/`, `fund-o-matic/`, `kylan-tietaja/`, `literary-lions/`, `medistudy/`, `pi-hole/`, `stations/`
 
 ## Core UI behavior
 - Tabs are controlled via `data-tab` / `data-panel` attributes and ARIA roles.

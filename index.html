@@ -143,8 +143,21 @@
           </article>
         </div>
         <details class="archive">
-          <summary data-i18n="more">Other projects (8)</summary>
+          <summary data-i18n="more">Other projects (9)</summary>
           <div class="projects-grid">
+            <!-- Project: WalkingPad Companion and Kylän tietäjä -->
+            <article class="project-card walk" data-tags="python typescript react pixijs bluetooth sqlite">
+              <div class="project-copy">
+                <h3 data-i18n="walkTitle">WalkingPad Companion and Kylän tietäjä</h3>
+                <p data-i18n="walkBody">My treadmill feeds a game prototype. A Python service listens to the WalkingPad over Bluetooth and stores each walk in SQLite. It only reads data, and a test checks that it never sends commands to the treadmill. In the game, set in Finnish mythology, walking builds a forest village.</p>
+                <div class="tags">
+                  <button type="button" data-tech="python" disabled>Python</button>
+                  <button type="button" data-tech="typescript" disabled>TypeScript</button>
+                  <button type="button" data-tech="react" disabled>React</button>
+                  <button type="button" data-tech="bluetooth" disabled>Bluetooth</button>
+                </div>
+              </div>
+            </article>
             <!-- Project: Stations Pathfinder -->
             <article class="project-card stations" data-tags="go algorithms image-output teamwork">
               <div class="project-copy">
@@ -168,10 +181,10 @@
               </div>
             </article>
             <!-- Project: Home lab -->
-            <article class="project-card lab" data-tags="docker raspberry-pi linux homelab monitoring networking">
+            <article class="project-card lab" data-tags="docker raspberry-pi linux homelab monitoring networking backup cloudflare">
               <div class="project-copy">
                 <h3 data-i18n="labTitle">Home lab</h3>
-                <p data-i18n="labBody">I run MediStudy in Docker at home and collect air quality data on a Raspberry Pi. I monitor the services, document the network and automate backups of the study database.</p>
+                <p data-i18n="labBody">I run MediStudy and other services in Docker at home, with public addresses behind Cloudflare Tunnel. In October 2026 a server’s SSD failed and took its own monitoring down with it, unnoticed. Now two monitoring instances watch each other, all four machines back up nightly with an off-site copy, and I’ve tested restoring the databases.</p>
                 <div class="tags">
                   <button type="button" data-tech="docker" disabled>Docker</button>
                   <button type="button" data-tech="raspberry-pi" disabled>Raspberry Pi</button>
@@ -209,7 +222,7 @@
             <article class="project-card pi" data-tags="raspberry-pi dns linux">
               <div class="project-copy">
                 <h3>Pi-hole</h3>
-                <p data-i18n="piBody">A power cut corrupted my Pi’s microSD card. I moved Pi-hole’s databases to USB storage and put logs in RAM to cut down on writes.</p>
+                <p data-i18n="piBody">A power cut corrupted my Pi’s microSD card. I moved Pi-hole’s databases to a USB drive, and the services that need it stop rather than write to the card if the drive is missing.</p>
                 <div class="tags">
                   <button type="button" data-tech="raspberry-pi" disabled>Raspberry Pi</button>
                   <button type="button" data-tech="dns" disabled>DNS</button>
@@ -312,7 +325,7 @@
         <div class="about">
           <div>
             <p data-i18n="aboutBody1">I used Python in my finance studies to gather data for company valuations. Later, as an investment analyst, I built tools to help with portfolio analysis. Eventually I decided to make software development my day job.</p>
-            <p data-i18n="aboutBody2">I’m especially interested in backend services and in how software interacts with physical devices. At home, I experiment with both on a Raspberry Pi.</p>
+            <p data-i18n="aboutBody2">I’m especially interested in backend services and in how software interacts with physical devices. At home, I experiment with both: a Raspberry Pi reads my indoor air sensor, and my treadmill feeds a game I’m building.</p>
           </div>
           <blockquote>
             <p data-i18n="howIWorkQuote">"Fantastic collaboration experience throughout. Attention to details and the drive to learn and make it better is there. 100 % reliable and dedicated to the project."</p>

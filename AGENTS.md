@@ -42,6 +42,7 @@ Keep README focused on this repository.
 ## Core UI behavior
 - Tabs are controlled via `data-tab` / `data-panel` attributes and ARIA roles.
 - Hero and header CTA links use `data-tab-link` to switch tabs.
+- A project card's title links to its project notes when the card has a notes page. The title link and the "Project notes" link must point to the same URL. Put `data-i18n` on the title's `<a>`, not the `<h3>`: translations replace `textContent` and would remove the link.
 - Theme toggle stores mode in `localStorage` key `theme`.
 - Language toggle stores mode in `localStorage` key `language`.
 - Tech filtering:

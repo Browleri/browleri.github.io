@@ -13,6 +13,9 @@ Commitment based funds, e.g. private equity, private debt and infrastructure fun
 With the rise in the popularity of this kind of funds, I thought it would be interesting to make a simple web app to plan fund commitments and future cash flows.
 
 That's why I've created the ***Fund-O-Matic***
+
+I built this project completely without AI tools.
+
 >NOTE: The repository for this is private and it can only be shared with potential employers.
 
 ### Implementation

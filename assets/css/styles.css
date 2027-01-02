@@ -218,6 +218,9 @@ html[lang="en"] .language-toggle [lang="en"], html[lang="fi"] .language-toggle [
 .project-copy { display: flex; flex-direction: column; align-items: start; flex: 1; gap: 16px; padding: clamp(24px, 2.6vw, 36px); }
 .project-copy > p:not(.eyebrow) { flex: 1; }
 .project-copy .links { margin-top: 3px; }
+/* Card titles link to the project notes, like the "Project notes" link below them */
+.project-card h3 a { text-decoration: none; }
+.project-card h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
 .project-link .icon, .back .icon { width: 1.03em; }
 .project-card.medi { display: grid; grid-column: 1/-1; grid-template-columns: 45% 55%; }
 .medi .project-copy { grid-area: 1/1; padding: clamp(28px, 3vw, 46px); align-self: center; }
@@ -226,7 +229,7 @@ html[lang="en"] .language-toggle [lang="en"], html[lang="fi"] .language-toggle [
 .medi .eyebrow::before { content: ""; height: 2px; width: 24px; background: var(--accent); }
 .medi { position: relative; }
 .medi .project-link::after { content: ""; position: absolute; inset: 0 0 0 45%; }
-.medi:has(.project-link:hover) { border-color: var(--accent); }
+.medi:has(.project-link:hover, h3 a:hover) { border-color: var(--accent); }
 .demo-label {
   position: absolute;
   z-index: 1;
